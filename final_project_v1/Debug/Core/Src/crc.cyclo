@@ -1,0 +1,3 @@
+../Core/Src/crc.c:3:9:reflect8	3
+../Core/Src/crc.c:10:10:reflect16	3
+../Core/Src/crc.c:17:10:crc16_mcrf4xx	4

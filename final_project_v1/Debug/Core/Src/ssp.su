@@ -1,0 +1,5 @@
+../Core/Src/ssp.c:6:6:send_frame	288	static
+../Core/Src/ssp.c:27:6:send_ack	24	static
+../Core/Src/ssp.c:31:6:send_not_ack	24	static
+../Core/Src/ssp.c:40:6:process_frame	72	static
+../Core/Src/ssp.c:107:6:uart_rx_handler	16	static
